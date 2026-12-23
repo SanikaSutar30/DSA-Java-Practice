@@ -1,2 +1,194 @@
-# DSA-Java-Practice
-Data Structures and Algorithms in Java | LeetCode, GeeksforGeeks and Infosys SP &amp; DSE Coding Preparation | Brute Force to Optimal Solutions
+# DSA Java Practice
+
+![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)
+![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode)
+![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Practice-2F8D46?style=for-the-badge&logo=geeksforgeeks)
+![GitHub](https://img.shields.io/badge/GitHub-DSA-black?style=for-the-badge&logo=github)
+
+## About This Repository
+
+This repository contains a structured collection of Data Structures
+and Algorithms (DSA) problems implemented in Java.
+
+It focuses on strengthening problem-solving skills, understanding
+algorithmic patterns, improving code efficiency, and preparing for
+technical interviews and coding assessments.
+
+The repository includes problems from LeetCode, GeeksforGeeks,
+and publicly shareable coding assessment practice questions.
+
+## Objectives
+
+- Strengthen Data Structures and Algorithms fundamentals.
+- Improve logical thinking and problem-solving skills.
+- Explore brute-force, better, and optimal approaches.
+- Understand time and space complexity.
+- Practice medium and hard-level coding problems.
+- Prepare for technical interviews and coding assessments.
+- Maintain consistent coding practice.
+
+## Technologies and Tools
+
+| Technology         | Purpose                   |
+| ------------------ | ------------------------- |
+| Java 17            | Programming language      |
+| Visual Studio Code | Development environment   |
+| Git                | Version control           |
+| GitHub             | Source code management    |
+| LeetCode           | Coding practice           |
+| GeeksforGeeks      | DSA learning and practice |
+
+## Repository Structure
+
+```text
+DSA-Java-Practice/
+│
+├── src/
+│   ├── _01_arrays/
+│   ├── _02_strings/
+│   ├── _03_hashing/
+│   ├── _04_twopointers/
+│   ├── _05_slidingwindow/
+│   ├── _06_prefixsum/
+│   ├── _07_sorting/
+│   ├── _08_binarysearch/
+│   ├── _09_recursion/
+│   ├── _10_backtracking/
+│   ├── _11_linkedlist/
+│   ├── _12_stack/
+│   ├── _13_queue/
+│   ├── _14_heap/
+│   ├── _15_bitmanipulation/
+│   ├── _16_greedy/
+│   ├── _17_dynamicprogramming/
+│   ├── _18_trees/
+│   ├── _19_graphs/
+│   ├── _20_trie/
+│   ├── _21_numbertheory/
+│   ├── _22_segmenttree/
+│   └── _23_infosys/
+│
+├── notes/
+├── pseudocode/
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
+The above structure represents the planned topic-wise organization.
+Folders will be added as problems are completed.
+
+## DSA Progress Tracker
+
+| No. | Topic                  | Problems Added | Status  |
+| --- | ---------------------- | -------------: | ------- |
+| 01  | Arrays                 |              0 | Pending |
+| 02  | Strings                |              0 | Pending |
+| 03  | Hashing                |              0 | Pending |
+| 04  | Two Pointers           |              0 | Pending |
+| 05  | Sliding Window         |              0 | Pending |
+| 06  | Prefix Sum             |              0 | Pending |
+| 07  | Sorting                |              0 | Pending |
+| 08  | Binary Search          |              0 | Pending |
+| 09  | Recursion              |              0 | Pending |
+| 10  | Backtracking           |              0 | Pending |
+| 11  | Linked List            |              0 | Pending |
+| 12  | Stack                  |              0 | Pending |
+| 13  | Queue                  |              0 | Pending |
+| 14  | Heap                   |              0 | Pending |
+| 15  | Bit Manipulation       |              0 | Pending |
+| 16  | Greedy Algorithms      |              0 | Pending |
+| 17  | Dynamic Programming    |              0 | Pending |
+| 18  | Trees                  |              0 | Pending |
+| 19  | Graphs                 |              0 | Pending |
+| 20  | Trie                   |              0 | Pending |
+| 21  | Number Theory          |              0 | Pending |
+| 22  | Segment Tree           |              0 | Pending |
+| 23  | Custom Coding Problems |              0 | Pending |
+
+## Problem Statistics
+
+| Difficulty | Solutions Added |
+| ---------- | --------------: |
+| Easy       |               0 |
+| Medium     |               0 |
+| Hard       |               0 |
+| **Total**  |           **0** |
+
+## Problem-Solving Methodology
+
+Each problem is approached through the following steps:
+
+1. Understand the problem statement.
+2. Analyze constraints and requirements.
+3. Identify the appropriate DSA pattern.
+4. Explore the brute-force approach.
+5. Explore better and optimal approaches.
+6. Implement the solution in Java.
+7. Perform a dry run.
+8. Analyze time and space complexity.
+9. Test sample inputs and edge cases.
+10. Document and upload the solution.
+
+## Problem Index
+
+### Arrays
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+
+### Strings
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+
+### Hashing
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+
+Additional topic-wise sections will be added as practice progresses.
+
+## How to Run the Programs
+
+### Prerequisites
+
+- Java Development Kit (JDK) 17 or above
+- Git
+- Visual Studio Code (optional)
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/SanikaSutar30/DSA-Java-Practice.git
+cd DSA-Java-Practice
+```
+
+Java programs can be executed using Visual Studio Code
+or compiled and executed using the Java command-line tools.
+
+## Practice Platforms
+
+- [GeeksforGeeks Profile](https://www.geeksforgeeks.org/profile/sanikasutar2003)
+- [LeetCode Profile](https://leetcode.com/u/SanikaSutar_2003/)
+
+## Author
+
+**Sanika Sutar**
+
+B.Tech Graduate | Java Full Stack Developer
+
+Passionate about Java development, Data Structures and Algorithms,
+problem-solving, and continuous learning.
+
+- [GitHub Profile](https://github.com/SanikaSutar30)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sanikasutar2003)
+
+## License
+
+This repository is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+Consistent Practice | Continuous Learning | Better Problem Solving
