@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              0 | Pending |
+| 01  | Arrays                 |              1 | In Progress |
 | 02  | Strings                |              0 | Pending |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -110,10 +110,10 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |               0 |
+| Easy       |               1 |
 | Medium     |               0 |
 | Hard       |               0 |
-| **Total**  |           **0** |
+| **Total**  |           **1** |
 
 ## Problem-Solving Methodology
 
@@ -136,6 +136,7 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/LC0001_TwoSum.java) |
 
 ### Strings
 
