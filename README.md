@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              5 | In Progress |
+| 01  | Arrays                 |              6 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |               5 |
-| Medium     |               2 |
+| Medium     |               3 |
 | Hard       |               0 |
 | Unrated    |               1 |
-| **Total**  |           **8** |
+| **Total**  |           **9** |
 
 ## Problem-Solving Methodology
 
@@ -141,7 +141,8 @@ Each problem is approached through the following steps:
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/_2_TwoSum.java) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Brute Force, Sorting, HashMap, HashSet | [View Solution](src/_01_arrays/_3_ContainsDuplicate.java) |
 | 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Brute Force, Running Sum, Kadane's Algorithm | [View Solution](src/_01_arrays/_4_MaximumSubarray.java) |
-| GFG | [Left Rotation](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Easy (practice) | Brute Force, Temporary Array, Modular Indexing, Reversal Algorithm | [View Solution](src/_01_arrays/_5_LeftRotation.java) |
+| GFG | [Left Rotation](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Easy (practice) | Brute Force, Temporary Array, Modular Indexing, Reversal Algorithm (two methods) | [View Solution](src/_01_arrays/_5_LeftRotation.java) |
+| 0189 | [Rotate Array (Right Rotation)](https://leetcode.com/problems/rotate-array/) | Medium | Reversal Algorithm (parts first, whole first) | [View Solution](src/_01_arrays/_6_RightRotation.java) |
 
 ### Strings
 

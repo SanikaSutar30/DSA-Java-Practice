@@ -94,6 +94,24 @@ public class _5_LeftRotation {
         reverse(nums, 0, n - 1);
     }
 
+    // Approach 4, Method 2: Reverse entire array first | O(n) time, O(1) space.
+    public static void reversalWholeFirst(int[] nums, int d) {
+        int n = nums.length;
+        if (n == 0) {
+            return;
+        }
+        d %= n;
+
+        // Reverse the entire array.
+        reverse(nums, 0, n - 1);
+
+        // Reverse the first n-d elements.
+        reverse(nums, 0, n - d - 1);
+
+        // Reverse the last d elements.
+        reverse(nums, n - d, n - 1);
+    }
+
     public static void reverse(int[] nums, int start, int end) {
         while (start < end) {
             int temp = nums[start];
@@ -125,6 +143,7 @@ public class _5_LeftRotation {
             int[] temporary = inputs[i].clone();
             int[] modular = inputs[i].clone();
             int[] optimal = inputs[i].clone();
+            int[] wholeFirst = inputs[i].clone();
 
             System.out.println("\nTest " + (i + 1) + ": "
                     + Arrays.toString(inputs[i]) + ", d = " + d);
@@ -139,8 +158,11 @@ public class _5_LeftRotation {
             check("Modular indexing", modular, expected[i]);
 
             optimalApproach(optimal, d);
-            check("Reversal algorithm", optimal, expected[i]);
+            check("Reversal: parts first", optimal, expected[i]);
+
+            reversalWholeFirst(wholeFirst, d);
+            check("Reversal: whole first", wholeFirst, expected[i]);
         }
-        System.out.println("\nAll 24 checks passed.");
+        System.out.println("\nAll 30 checks passed.");
     }
 }
