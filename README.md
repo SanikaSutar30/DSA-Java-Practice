@@ -83,7 +83,7 @@ Folders will be added as problems are completed.
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
 | 01  | Arrays                 |              2 | In Progress |
-| 02  | Strings                |              0 | Pending |
+| 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
 | 05  | Sliding Window         |              0 | Pending |
@@ -110,10 +110,10 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |               2 |
+| Easy       |               3 |
 | Medium     |               0 |
 | Hard       |               0 |
-| **Total**  |           **2** |
+| **Total**  |           **3** |
 
 ## Problem-Solving Methodology
 
@@ -143,6 +143,7 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
+| 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Brute Force, Sorting, Two HashMaps, Single HashMap, Frequency Array | [View Solution](src/_02_strings/LC0242_ValidAnagram.java) |
 
 ### Hashing
 
