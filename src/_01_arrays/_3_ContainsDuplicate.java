@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.Set;
 
 /** LeetCode 217: Contains Duplicate. */
-public class LC0217_ContainsDuplicate {
+public class _3_ContainsDuplicate {
 
     // Approach 1: Brute force | O(n^2) time, O(1) space.
     public static boolean bruteForce(int[] nums) {

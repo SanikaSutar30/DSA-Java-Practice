@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /** LeetCode 1: Two Sum. Return the original indices of two distinct elements. */
-public class LC0001_TwoSum {
+public class _2_TwoSum {
 
     // Approach 1: Brute force | O(n^2) time, O(1) auxiliary space.
     public static int[] bruteForce(int[] nums, int target) {

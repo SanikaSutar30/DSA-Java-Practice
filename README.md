@@ -136,14 +136,14 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
-| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/LC0001_TwoSum.java) |
-| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Brute Force, Sorting, HashMap, HashSet | [View Solution](src/_01_arrays/LC0217_ContainsDuplicate.java) |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/_2_TwoSum.java) |
+| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Brute Force, Sorting, HashMap, HashSet | [View Solution](src/_01_arrays/_3_ContainsDuplicate.java) |
 
 ### Strings
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
-| 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Brute Force, Sorting, Two HashMaps, Single HashMap, Frequency Array | [View Solution](src/_02_strings/LC0242_ValidAnagram.java) |
+| 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Brute Force, Sorting, Two HashMaps, Single HashMap, Frequency Array | [View Solution](src/_02_strings/_1_ValidAnagram.java) |
 
 ### Hashing
 

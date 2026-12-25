@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /** LeetCode 242: Valid Anagram (lowercase English letters). */
-public class LC0242_ValidAnagram {
+public class _1_ValidAnagram {
 
     // Approach 1: Brute force | O(n^2) time, O(n) space.
     public static boolean bruteForce(String s, String t) {
