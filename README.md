@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              2 | In Progress |
+| 01  | Arrays                 |              4 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -104,16 +104,17 @@ Folders will be added as problems are completed.
 | 20  | Trie                   |              0 | Pending |
 | 21  | Number Theory          |              0 | Pending |
 | 22  | Segment Tree           |              0 | Pending |
-| 23  | Custom Coding Problems |              0 | Pending |
+| 23  | Custom Coding Problems |              1 | In Progress |
 
 ## Problem Statistics
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |               3 |
-| Medium     |               0 |
+| Easy       |               4 |
+| Medium     |               1 |
 | Hard       |               0 |
-| **Total**  |           **3** |
+| Unrated    |               1 |
+| **Total**  |           **6** |
 
 ## Problem-Solving Methodology
 
@@ -136,8 +137,10 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
+| 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Brute Force, HashMap, XOR | [View Solution](src/_01_arrays/_1_SingleNumber.java) |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/_2_TwoSum.java) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Brute Force, Sorting, HashMap, HashSet | [View Solution](src/_01_arrays/_3_ContainsDuplicate.java) |
+| 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Brute Force, Running Sum, Kadane's Algorithm | [View Solution](src/_01_arrays/_4_MaximumSubarray.java) |
 
 ### Strings
 
@@ -149,6 +152,14 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
+
+### Custom Coding Problems (Infosys)
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| 01 | Unique Subarray Sums | Unrated | Brute Force, Running Sum + HashSet, Prefix Sum + HashSet | [View Solution](src/_23_infosys/_1_UniqueSubarraySums.java) |
+
+The supplied Unique Subarray Sums constraints omit the array-value range; the quadratic baseline may not pass the largest cases.
 
 Additional topic-wise sections will be added as practice progresses.
 
