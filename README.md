@@ -141,7 +141,7 @@ Each problem is approached through the following steps:
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Brute Force, Sorting + Two Pointers, Two-Pass HashMap, One-Pass HashMap | [View Solution](src/_01_arrays/_2_TwoSum.java) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Brute Force, Sorting, HashMap, HashSet | [View Solution](src/_01_arrays/_3_ContainsDuplicate.java) |
 | 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Brute Force, Running Sum, Kadane's Algorithm | [View Solution](src/_01_arrays/_4_MaximumSubarray.java) |
-| GFG | [Left Rotation](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Easy (practice) | Brute Force (one-position rotation) | [View Solution](src/_01_arrays/_5_LeftRotation.java) |
+| GFG | [Left Rotation](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Easy (practice) | Brute Force, Temporary Array, Modular Indexing, Reversal Algorithm | [View Solution](src/_01_arrays/_5_LeftRotation.java) |
 
 ### Strings
 
