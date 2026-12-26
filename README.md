@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              9 | In Progress |
+| 01  | Arrays                 |              12 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -102,7 +102,7 @@ Folders will be added as problems are completed.
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
-| 21  | Number Theory          |              0 | Pending |
+| 21  | Number Theory          |              1 | In Progress |
 | 22  | Segment Tree           |              0 | Pending |
 | 23  | Custom Coding Problems |              1 | In Progress |
 
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |               7 |
+| Easy       |              11 |
 | Medium     |               3 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **12** |
+| **Total**  |          **16** |
 
 ## Problem-Solving Methodology
 
@@ -147,6 +147,10 @@ Each problem is approached through the following steps:
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Brute Force, Sorting, HashSet, Frequency Array | [View Solution](src/_01_arrays/_8_FindMissingElements.java) |
 | GFG | Count Pairs with Given Sum | Unrated (practice) | Brute Force, Sorting + Binary Search (Lower/Upper Bound), One-Pass HashMap | [View Solution](src/_01_arrays/_9_CountPairsWithGivenSum.java) |
 
+| Mock Q1 | Largest Element in an Array | Easy (practice) | Linear Traversal, Recursion, Sorting (comparison only), Sorted Array | [View Solution](src/_01_arrays/_10_LargestElement.java) |
+| Mock Q2 | Frequency of Each Element | Easy (practice) | Nested Loops, Sorting, Frequency Array, HashMap, TreeMap, LinkedHashMap | [View Solution](src/_01_arrays/_11_FrequencyOfElements.java) |
+| 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Nested Loops, Sorting, HashMap + HashSet (three methods), Frequency Array | [View Solution](src/_01_arrays/_12_UniqueNumberOfOccurrences.java) |
+
 ### Strings
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
@@ -163,6 +167,12 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Brute Force, Running Sum, Prefix Sum Array, All-Sum Frequencies, One-Pass Prefix Sum + HashMap | [View Solution](src/_06_prefixsum/_1_SubarraySumEqualsK.java) |
+
+### Number Theory
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| Mock Q3 | Check if a Number is Prime | Easy (practice) | Count Factors, Trial Division, Square Root, Skip Even Divisors, 6k ± 1 | [View Solution](src/_21_numbertheory/_1_PrimeNumber.java) |
 
 ### Custom Coding Problems (Infosys)
 
