@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              8 | In Progress |
+| 01  | Arrays                 |              9 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -113,8 +113,8 @@ Folders will be added as problems are completed.
 | Easy       |               7 |
 | Medium     |               3 |
 | Hard       |               0 |
-| Unrated    |               1 |
-| **Total**  |          **11** |
+| Unrated    |               2 |
+| **Total**  |          **12** |
 
 ## Problem-Solving Methodology
 
@@ -145,6 +145,7 @@ Each problem is approached through the following steps:
 | 0189 | [Rotate Array (Right Rotation)](https://leetcode.com/problems/rotate-array/) | Medium | Reversal Algorithm (parts first, whole first) | [View Solution](src/_01_arrays/_6_RightRotation.java) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Brute Force, Sorting, HashSet, Frequency Array, Mathematical Sum, XOR | [View Solution](src/_01_arrays/_7_MissingNumber.java) |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Brute Force, Sorting, HashSet, Frequency Array | [View Solution](src/_01_arrays/_8_FindMissingElements.java) |
+| GFG | Count Pairs with Given Sum | Unrated (practice) | Brute Force, Sorting + Binary Search (Lower/Upper Bound), One-Pass HashMap | [View Solution](src/_01_arrays/_9_CountPairsWithGivenSum.java) |
 
 ### Strings
 
