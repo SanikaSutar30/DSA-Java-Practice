@@ -89,7 +89,7 @@ Folders will be added as problems are completed.
 | 05  | Sliding Window         |              0 | Pending |
 | 06  | Prefix Sum             |              1 | In Progress |
 | 07  | Sorting                |              0 | Pending |
-| 08  | Binary Search          |              0 | Pending |
+| 08  | Binary Search          |              1 | In Progress |
 | 09  | Recursion              |              0 | Pending |
 | 10  | Backtracking           |              0 | Pending |
 | 11  | Linked List            |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              13 |
-| Medium     |               3 |
+| Medium     |               4 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **18** |
+| **Total**  |          **19** |
 
 ## Problem-Solving Methodology
 
@@ -168,6 +168,12 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Brute Force, Running Sum, Prefix Sum Array, All-Sum Frequencies, One-Pass Prefix Sum + HashMap | [View Solution](src/_06_prefixsum/_1_SubarraySumEqualsK.java) |
+
+### Binary Search
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Linear Search, Pivot + Binary Search, Modified Binary Search (Recursive and Iterative) | [View Solution](src/_08_binarysearch/_1_SearchInRotatedSortedArray.java) |
 
 ### Number Theory
 
