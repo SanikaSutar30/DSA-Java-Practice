@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              13 | In Progress |
+| 01  | Arrays                 |              14 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              13 |
-| Medium     |               4 |
+| Medium     |               5 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **19** |
+| **Total**  |          **20** |
 
 ## Problem-Solving Methodology
 
@@ -151,6 +151,7 @@ Each problem is approached through the following steps:
 | Mock Q2 | Frequency of Each Element | Easy (practice) | Nested Loops, Sorting, Frequency Array, HashMap, TreeMap, LinkedHashMap | [View Solution](src/_01_arrays/_11_FrequencyOfElements.java) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Nested Loops, Sorting, HashMap + HashSet (three methods), Frequency Array | [View Solution](src/_01_arrays/_12_UniqueNumberOfOccurrences.java) |
 | 2956 | [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) | Easy | Brute Force, Sorting + Binary Search (two methods), HashMap (two methods), HashSet, Frequency Array | [View Solution](src/_01_arrays/_13_FindCommonElementsBetweenTwoArrays.java) |
+| 0442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | Brute Force, Sorting, HashMap (two methods), HashSet (two methods), Frequency Array (two methods), Cyclic Sort, Negative Marking | [View Solution](src/_01_arrays/_14_FindAllDuplicatesInAnArray.java) |
 
 ### Strings
 
