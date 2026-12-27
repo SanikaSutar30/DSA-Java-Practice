@@ -89,7 +89,7 @@ Folders will be added as problems are completed.
 | 05  | Sliding Window         |              0 | Pending |
 | 06  | Prefix Sum             |              1 | In Progress |
 | 07  | Sorting                |              0 | Pending |
-| 08  | Binary Search          |              1 | In Progress |
+| 08  | Binary Search          |              2 | In Progress |
 | 09  | Recursion              |              0 | Pending |
 | 10  | Backtracking           |              0 | Pending |
 | 11  | Linked List            |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              13 |
-| Medium     |               6 |
+| Medium     |               7 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **21** |
+| **Total**  |          **22** |
 
 ## Problem-Solving Methodology
 
@@ -177,6 +177,8 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Linear Search, Pivot + Binary Search, Modified Binary Search (Recursive and Iterative) | [View Solution](src/_08_binarysearch/_1_SearchInRotatedSortedArray.java) |
+
+| 0153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Linear Search, Sorting, Linear Pivot Search, Binary Pivot Detection, Modified Binary Search, Recursive Binary Search | [View Solution](src/_08_binarysearch/_2_FindMinimumInRotatedSortedArray.java) |
 
 ### Number Theory
 
