@@ -102,7 +102,7 @@ Folders will be added as problems are completed.
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
-| 21  | Number Theory          |              1 | In Progress |
+| 21  | Number Theory          |              2 | In Progress |
 | 22  | Segment Tree           |              0 | Pending |
 | 23  | Custom Coding Problems |              1 | In Progress |
 
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              11 |
+| Easy       |              12 |
 | Medium     |               3 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **16** |
+| **Total**  |          **17** |
 
 ## Problem-Solving Methodology
 
@@ -173,6 +173,7 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | Mock Q3 | Check if a Number is Prime | Easy (practice) | Count Factors, Trial Division, Square Root, Skip Even Divisors, 6k ± 1 | [View Solution](src/_21_numbertheory/_1_PrimeNumber.java) |
+| HackerRank | [Between Two Sets](https://www.hackerrank.com/challenges/between-two-sets/problem) | Easy (practice) | Brute Force, LCM + GCD, Divisor Counting | [View Solution](src/_21_numbertheory/_2_BetweenTwoSets.java) |
 
 ### Custom Coding Problems (Infosys)
 
