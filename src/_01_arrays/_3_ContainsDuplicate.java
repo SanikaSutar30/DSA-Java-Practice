@@ -13,6 +13,7 @@ public class _3_ContainsDuplicate {
     public static boolean bruteForce(int[] nums) {
         for (int i = 0; i < nums.length; i++) {
             for (int j = i + 1; j < nums.length; j++) {
+                // Compare the current element with each remaining element.
                 if (nums[i] == nums[j]) {
                     return true;
                 }
@@ -24,6 +25,7 @@ public class _3_ContainsDuplicate {
     // Approach 2: Sorting | O(n log n) time, auxiliary space depends on sort.
     // This approach modifies the input array.
     public static boolean sortingApproach(int[] nums) {
+        // Sorting places equal elements next to each other.
         Arrays.sort(nums);
         for (int i = 0; i < nums.length - 1; i++) {
             if (nums[i] == nums[i + 1]) {
@@ -37,6 +39,7 @@ public class _3_ContainsDuplicate {
     public static boolean hashMapApproach(int[] nums) {
         Map<Integer, Integer> map = new HashMap<>();
         for (int i = 0; i < nums.length; i++) {
+            // A previously stored key indicates a duplicate.
             if (map.containsKey(nums[i])) {
                 return true;
             }
@@ -49,6 +52,7 @@ public class _3_ContainsDuplicate {
     public static boolean hashSetApproach(int[] nums) {
         Set<Integer> set = new HashSet<>();
         for (int i = 0; i < nums.length; i++) {
+            // Check membership before inserting the element.
             if (set.contains(nums[i])) {
                 return true;
             }
@@ -57,7 +61,8 @@ public class _3_ContainsDuplicate {
         return false;
     }
 
-    // Concise HashSet variant: add() returns false for an existing element.
+    // Approach 5: HashSet using add() | O(n) expected time, O(n) space.
+    // add() returns true for a new element and false for a duplicate.
     public static boolean optimalApproach(int[] nums) {
         Set<Integer> set = new HashSet<>();
         for (int num : nums) {
