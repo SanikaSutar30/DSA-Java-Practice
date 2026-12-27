@@ -70,6 +70,50 @@ public class _2_TwoSum {
         return new int[0];
     }
 
+    // Approach 5: Sorting + binary search | O(n log n) time, O(n) space.
+    public static int[] sortingBinarySearchApproach(int[] nums, int target) {
+        int n = nums.length;
+        int[][] pairs = new int[n][2];
+
+        // Preserve each value and its original index.
+        for (int i = 0; i < n; i++) {
+            pairs[i][0] = nums[i];
+            pairs[i][1] = i;
+        }
+
+        Arrays.sort(pairs, (a, b) -> Integer.compare(a[0], b[0]));
+
+        for (int i = 0; i < n - 1; i++) {
+            // Use long to avoid overflow while calculating the complement.
+            long complement = (long) target - pairs[i][0];
+
+            // Search only the remaining elements to avoid reusing an index.
+            int j = binarySearch(pairs, i + 1, n - 1, complement);
+
+            if (j != -1) {
+                return new int[]{pairs[i][1], pairs[j][1]};
+            }
+        }
+
+        return new int[0];
+    }
+
+    private static int binarySearch(int[][] pairs, int left, int right, long target) {
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+
+            if (pairs[mid][0] == target) {
+                return mid;
+            } else if (pairs[mid][0] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+            }
+        }
+
+        return -1;
+    }
+
     private static void check(String approach, int[] actual, int[] expected) {
         int[] sorted = actual.clone();
         Arrays.sort(sorted);
@@ -93,7 +137,8 @@ public class _2_TwoSum {
             check("Sorting + two pointers", sortingApproach(inputs[i], targets[i]), expected[i]);
             check("Two-pass HashMap", twoPassHashMap(inputs[i], targets[i]), expected[i]);
             check("One-pass HashMap", optimalApproach(inputs[i], targets[i]), expected[i]);
+            check("Sorting + binary search", sortingBinarySearchApproach(inputs[i], targets[i]), expected[i]);
         }
-        System.out.println("\nAll 28 checks passed.");
+        System.out.println("\nAll 35 checks passed.");
     }
 }
