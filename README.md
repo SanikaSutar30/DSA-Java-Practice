@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              12 | In Progress |
+| 01  | Arrays                 |              13 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              12 |
+| Easy       |              13 |
 | Medium     |               3 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **17** |
+| **Total**  |          **18** |
 
 ## Problem-Solving Methodology
 
@@ -150,6 +150,7 @@ Each problem is approached through the following steps:
 | Mock Q1 | Largest Element in an Array | Easy (practice) | Linear Traversal, Recursion, Sorting (comparison only), Sorted Array | [View Solution](src/_01_arrays/_10_LargestElement.java) |
 | Mock Q2 | Frequency of Each Element | Easy (practice) | Nested Loops, Sorting, Frequency Array, HashMap, TreeMap, LinkedHashMap | [View Solution](src/_01_arrays/_11_FrequencyOfElements.java) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Nested Loops, Sorting, HashMap + HashSet (three methods), Frequency Array | [View Solution](src/_01_arrays/_12_UniqueNumberOfOccurrences.java) |
+| 2956 | [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) | Easy | Brute Force, Sorting + Binary Search (two methods), HashMap (two methods), HashSet, Frequency Array | [View Solution](src/_01_arrays/_13_FindCommonElementsBetweenTwoArrays.java) |
 
 ### Strings
 
