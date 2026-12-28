@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              20 | In Progress |
+| 01  | Arrays                 |              21 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              14 |
-| Medium     |               11 |
+| Medium     |               12 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **27** |
+| **Total**  |          **28** |
 
 ## Problem-Solving Methodology
 
@@ -164,6 +164,8 @@ Each problem is approached through the following steps:
 | 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Brute Force, Division with Zero Handling (practice only), Prefix and Suffix Arrays, Prefix Array + Running Suffix, Space-Optimized Prefix and Suffix (two variants) | [View Solution](src/_01_arrays/_19_ProductOfArrayExceptSelf.java) |
 
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Brute Force, Running Product, Prefix and Suffix Product, Dynamic Programming, Modified Kadane (two variants) | [View Solution](src/_01_arrays/_20_MaximumProductSubarray.java) |
+
+| 0031 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Generate All Permutations + Sorting, Pivot + Swap + Sort, Pivot + Swap + Reverse | [View Solution](src/_01_arrays/_21_NextPermutation.java) |
 
 ### Strings
 
