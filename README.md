@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              17 | In Progress |
+| 01  | Arrays                 |              18 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              14 |
-| Medium     |               8 |
+| Medium     |               9 |
 | Hard       |               0 |
 | Unrated    |               2 |
-| **Total**  |          **24** |
+| **Total**  |          **25** |
 
 ## Problem-Solving Methodology
 
@@ -158,6 +158,8 @@ Each problem is approached through the following steps:
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Brute Force, Prefix Minimum, Suffix Maximum, Dynamic Programming (two variants), Kadane (two variants), Greedy (three variants) | [View Solution](src/_01_arrays/_16_BestTimeToBuyAndSellStock.java) |
 
 | Practice | Minimum Lights to Illuminate a Road | Medium | Direct Marking + Greedy, Interval Sorting + Greedy, Difference Array + Prefix Sum + Greedy | [View Solution](src/_01_arrays/_17_MinimumLightsToIlluminateARoad.java) |
+
+| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Brute Force, Sorting, Sorting + Binary Search (two variants), HashMap Boundary Length, HashSet, Union Find | [View Solution](src/_01_arrays/_18_LongestConsecutiveSequence.java) |
 
 ### Strings
 
