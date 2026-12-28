@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              1 | In Progress |
+| 17  | Dynamic Programming    |              2 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              15 |
-| Medium     |               12 |
+| Medium     |               13 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **30** |
+| **Total**  |          **31** |
 
 ## Problem-Solving Methodology
 
@@ -199,6 +199,8 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Brute Force Recursion, Memoization, Tabulation, Space-Optimized DP, Mathematical Combinations, Matrix Exponentiation, Fibonacci Fast Doubling | [View Solution](src/_17_dynamicprogramming/_1_ClimbingStairs.java) |
+
+| 0120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | Brute Force Recursion, Memoization, Top-Down Tabulation, Bottom-Up Tabulation, Space-Optimized DP, In-place DP | [View Solution](src/_17_dynamicprogramming/_2_Triangle.java) |
 
 ### Number Theory
 
