@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              4 | In Progress |
+| 17  | Dynamic Programming    |              5 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              15 |
-| Medium     |               15 |
+| Medium     |               16 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **33** |
+| **Total**  |          **34** |
 
 ## Problem-Solving Methodology
 
@@ -205,6 +205,8 @@ Each problem is approached through the following steps:
 | 0198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | Brute Force Recursion, Memoization, Tabulation, Space-Optimized DP, Take and Skip DP, In-place DP | [View Solution](src/_17_dynamicprogramming/_3_HouseRobber.java) |
 
 | 0213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Two Arrays + Tabulation, Range Recursion, Range Memoization, Range Tabulation, Range Space-Optimized DP, Range Take and Skip DP | [View Solution](src/_17_dynamicprogramming/_4_HouseRobberII.java) |
+
+| 0337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Brute Force Recursion, HashMap Memoization, Two-State Memoization, Postorder DFS + Tree DP, Iterative Postorder + Tree DP | [View Solution](src/_17_dynamicprogramming/_5_HouseRobberIII.java) |
 
 ### Number Theory
 
