@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              21 | In Progress |
+| 01  | Arrays                 |              22 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -112,9 +112,9 @@ Folders will be added as problems are completed.
 | ---------- | --------------: |
 | Easy       |              14 |
 | Medium     |               12 |
-| Hard       |               0 |
+| Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **28** |
+| **Total**  |          **29** |
 
 ## Problem-Solving Methodology
 
@@ -166,6 +166,8 @@ Each problem is approached through the following steps:
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Brute Force, Running Product, Prefix and Suffix Product, Dynamic Programming, Modified Kadane (two variants) | [View Solution](src/_01_arrays/_20_MaximumProductSubarray.java) |
 
 | 0031 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Generate All Permutations + Sorting, Pivot + Swap + Sort, Pivot + Swap + Reverse | [View Solution](src/_01_arrays/_21_NextPermutation.java) |
+
+| 0041 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | Brute Force, Sorting, HashSet, Frequency Array, Boolean Array, Negative Marking, Cyclic Sort | [View Solution](src/_01_arrays/_22_FirstMissingPositive.java) |
 
 ### Strings
 
