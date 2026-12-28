@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              0 | Pending |
+| 17  | Dynamic Programming    |              1 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              14 |
+| Easy       |              15 |
 | Medium     |               12 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **29** |
+| **Total**  |          **30** |
 
 ## Problem-Solving Methodology
 
@@ -193,6 +193,12 @@ Each problem is approached through the following steps:
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Linear Search, Pivot + Binary Search, Modified Binary Search (Recursive and Iterative) | [View Solution](src/_08_binarysearch/_1_SearchInRotatedSortedArray.java) |
 
 | 0153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Linear Search, Sorting, Linear Pivot Search, Binary Pivot Detection, Modified Binary Search, Recursive Binary Search | [View Solution](src/_08_binarysearch/_2_FindMinimumInRotatedSortedArray.java) |
+
+### Dynamic Programming
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Brute Force Recursion, Memoization, Tabulation, Space-Optimized DP, Mathematical Combinations, Matrix Exponentiation, Fibonacci Fast Doubling | [View Solution](src/_17_dynamicprogramming/_1_ClimbingStairs.java) |
 
 ### Number Theory
 
