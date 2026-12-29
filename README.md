@@ -93,7 +93,7 @@ Folders will be added as problems are completed.
 | 09  | Recursion              |              0 | Pending |
 | 10  | Backtracking           |              0 | Pending |
 | 11  | Linked List            |              0 | Pending |
-| 12  | Stack                  |              0 | Pending |
+| 12  | Stack                  |              1 | In Progress |
 | 13  | Queue                  |              0 | Pending |
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              16 |
+| Easy       |              17 |
 | Medium     |               20 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **39** |
+| **Total**  |          **40** |
 
 ## Problem-Solving Methodology
 
@@ -197,6 +197,12 @@ Each problem is approached through the following steps:
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Linear Search, Pivot + Binary Search, Modified Binary Search (Recursive and Iterative) | [View Solution](src/_08_binarysearch/_1_SearchInRotatedSortedArray.java) |
 
 | 0153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Linear Search, Sorting, Linear Pivot Search, Binary Pivot Detection, Modified Binary Search, Recursive Binary Search | [View Solution](src/_08_binarysearch/_2_FindMinimumInRotatedSortedArray.java) |
+
+### Stack
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | String Replacement, StringBuilder, Stack, Stack + HashMap, ArrayDeque, Custom Character Array Stack | [View Solution](src/_12_stack/_1_ValidParentheses.java) |
 
 ### Dynamic Programming
 
