@@ -82,7 +82,7 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              22 | In Progress |
+| 01  | Arrays                 |              24 | In Progress |
 | 02  | Strings                |              1 | In Progress |
 | 03  | Hashing                |              0 | Pending |
 | 04  | Two Pointers           |              0 | Pending |
@@ -98,9 +98,9 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              6 | In Progress |
+| 17  | Dynamic Programming    |              7 | In Progress |
 | 18  | Trees                  |              0 | Pending |
-| 19  | Graphs                 |              0 | Pending |
+| 19  | Graphs                 |              1 | In Progress |
 | 20  | Trie                   |              0 | Pending |
 | 21  | Number Theory          |              2 | In Progress |
 | 22  | Segment Tree           |              0 | Pending |
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              15 |
-| Medium     |               17 |
+| Easy       |              16 |
+| Medium     |               20 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **35** |
+| **Total**  |          **39** |
 
 ## Problem-Solving Methodology
 
@@ -169,6 +169,10 @@ Each problem is approached through the following steps:
 
 | 0041 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | Brute Force, Sorting, HashSet, Frequency Array, Boolean Array, Negative Marking, Cyclic Sort | [View Solution](src/_01_arrays/_22_FirstMissingPositive.java) |
 
+| 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Brute Force, Sorting, HashMap, One-Pass HashMap, Divide and Conquer, Bit Counting, Boyer-Moore Voting | [View Solution](src/_01_arrays/_23_MajorityElement.java) |
+
+| HackerRank | [Pairs](https://www.hackerrank.com/challenges/pairs/problem) | Medium | Brute Force, Sorting + Binary Search, One-Pass HashMap | [View Solution](src/_01_arrays/_24_Pairs.java) |
+
 ### Strings
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
@@ -209,6 +213,14 @@ Each problem is approached through the following steps:
 | 0337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Brute Force Recursion, HashMap Memoization, Two-State Memoization, Postorder DFS + Tree DP, Iterative Postorder + Tree DP | [View Solution](src/_17_dynamicprogramming/_5_HouseRobberIII.java) |
 
 | 0322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Brute Force Recursion, Pick / Not Pick Recursion, 1D Memoization, 2D Memoization, 2D Tabulation, Space-Optimized DP, BFS | [View Solution](src/_17_dynamicprogramming/_6_CoinChange.java) |
+
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | Generate Subsequences, Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_7_LongestCommonSubsequence.java) |
+
+### Graphs
+
+| Problem No. | Problem Name | Difficulty | Approach | Java Solution |
+| ----------- | ------------ | ---------- | -------- | ------------- |
+| Practice | Maximum Vertex-Profit Path in a DAG | Medium (practice) | Brute Force DFS, DFS + Memoization, DFS Topological Sort + DP, Kahn's Algorithm + DP | [View Solution](src/_19_graphs/_1_MaxProfitInDAG.java) |
 
 ### Number Theory
 
