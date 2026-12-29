@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              5 | In Progress |
+| 17  | Dynamic Programming    |              6 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              0 | Pending |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              15 |
-| Medium     |               16 |
+| Medium     |               17 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **34** |
+| **Total**  |          **35** |
 
 ## Problem-Solving Methodology
 
@@ -207,6 +207,8 @@ Each problem is approached through the following steps:
 | 0213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Two Arrays + Tabulation, Range Recursion, Range Memoization, Range Tabulation, Range Space-Optimized DP, Range Take and Skip DP | [View Solution](src/_17_dynamicprogramming/_4_HouseRobberII.java) |
 
 | 0337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Brute Force Recursion, HashMap Memoization, Two-State Memoization, Postorder DFS + Tree DP, Iterative Postorder + Tree DP | [View Solution](src/_17_dynamicprogramming/_5_HouseRobberIII.java) |
+
+| 0322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Brute Force Recursion, Pick / Not Pick Recursion, 1D Memoization, 2D Memoization, 2D Tabulation, Space-Optimized DP, BFS | [View Solution](src/_17_dynamicprogramming/_6_CoinChange.java) |
 
 ### Number Theory
 
