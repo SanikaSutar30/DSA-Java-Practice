@@ -230,7 +230,7 @@ Each problem is approached through the following steps:
 
 | 0072 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Brute Force Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_10_EditDistance.java) |
 
-| 0139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | Brute Force Recursion, Memoization + HashSet, Bottom-Up DP, Maximum Word Length DP, BFS, Trie + DP | [View Solution](src/_17_dynamicprogramming/_11_WordBreak.java) |
+| 0139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | Brute Force Recursion, Memoization + HashSet, Bottom-Up DP, Maximum Word Length DP (forward and backward traversal), BFS, Trie + DP | [View Solution](src/_17_dynamicprogramming/_11_WordBreak.java) |
 
 ### Graphs
 
