@@ -105,6 +105,37 @@ public class _11_WordBreak {
     // TC: O(N*K^2 + L + N + D), Auxiliary SC: O(N + D + 1).
     // For non-empty dictionary words and positive K: O(N*K^2 + L).
 
+    public static boolean optimizedDPBackward(String s, List<String> wordDict) {
+        // Approach 4 (Variant) — Optimized DP Using Backward Traversal
+
+        // Populate the HashSet with dictionary words.
+        Set<String> wordSet = new HashSet<>(wordDict);
+
+        // Find maximum dictionary word length.
+        int maxLen = 0;
+        for (String word : wordDict) {
+            maxLen = Math.max(maxLen, word.length());
+        }
+
+        int n = s.length();
+        boolean[] dp = new boolean[n + 1];
+        dp[0] = true;
+
+        // Traverse prefixes and try shorter words first.
+        for (int i = 1; i <= n; i++) {
+            for (int j = i - 1; j >= Math.max(0, i - maxLen); j--) {
+                // Check valid prefix and dictionary word.
+                if (dp[j] && wordSet.contains(s.substring(j, i))) {
+                    dp[i] = true;
+                    break;
+                }
+            }
+        }
+        return dp[n];
+    }
+    // TC: O(N*K^2 + L + N + D), Auxiliary SC: O(N + D + 1).
+    // For non-empty dictionary words and positive K: O(N*K^2 + L).
+
     public static boolean bfs(String s, List<String> wordDict) {
         // Approach 5 — Breadth-First Search Using Queue + HashSet
         int n = s.length();
@@ -213,6 +244,7 @@ public class _11_WordBreak {
             check("Memoization", memoization(s, words), expected[i]);
             check("Bottom-up DP", tabulation(s, words), expected[i]);
             check("Optimized DP", optimizedDP(s, words), expected[i]);
+            check("Optimized DP backward", optimizedDPBackward(s, words), expected[i]);
             check("BFS", bfs(s, words), expected[i]);
             check("Trie + DP", trieDP(s, words), expected[i]);
         }
@@ -223,6 +255,7 @@ public class _11_WordBreak {
         check("Large memoization", memoization(difficult, words), false);
         check("Large tabulation", tabulation(difficult, words), false);
         check("Large optimized DP", optimizedDP(difficult, words), false);
+        check("Large optimized DP backward", optimizedDPBackward(difficult, words), false);
         check("Large BFS", bfs(difficult, words), false);
         check("Large Trie + DP", trieDP(difficult, words), false);
     }
