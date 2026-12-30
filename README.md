@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              8 | In Progress |
+| 17  | Dynamic Programming    |              11 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              1 | In Progress |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              17 |
-| Medium     |               22 |
+| Medium     |               25 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **42** |
+| **Total**  |          **45** |
 
 ## Problem-Solving Methodology
 
@@ -225,6 +225,12 @@ Each problem is approached through the following steps:
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | Generate Subsequences, Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_7_LongestCommonSubsequence.java) |
 
 | 0300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Generate Subsequences, Pick / Not Pick Recursion, 2D Memoization, 2D Tabulation, Space-Optimized Tabulation, 1D DP (two variants), Binary Search + Patience Sorting | [View Solution](src/_17_dynamicprogramming/_8_LongestIncreasingSubsequence.java) |
+
+| 0673 | [Number of Longest Increasing Subsequences](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Medium | Generate Subsequences, Pick / Not Pick Recursion, 2D Memoization, Length and Count DP Arrays, Segment Tree, Fenwick Tree | [View Solution](src/_17_dynamicprogramming/_9_NumberOfLongestIncreasingSubsequences.java) |
+
+| 0072 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Brute Force Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_10_EditDistance.java) |
+
+| 0139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | Brute Force Recursion, Memoization + HashSet, Bottom-Up DP, Maximum Word Length DP, BFS, Trie + DP | [View Solution](src/_17_dynamicprogramming/_11_WordBreak.java) |
 
 ### Graphs
 
