@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              11 | In Progress |
+| 17  | Dynamic Programming    |              12 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              1 | In Progress |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              17 |
-| Medium     |               25 |
+| Medium     |               26 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **45** |
+| **Total**  |          **46** |
 
 ## Problem-Solving Methodology
 
@@ -231,6 +231,8 @@ Each problem is approached through the following steps:
 | 0072 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Brute Force Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_10_EditDistance.java) |
 
 | 0139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | Brute Force Recursion, Memoization + HashSet, Bottom-Up DP, Maximum Word Length DP (forward and backward traversal), BFS, Trie + DP | [View Solution](src/_17_dynamicprogramming/_11_WordBreak.java) |
+
+| 0516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | Generate Subsequences, Two-Pointer Recursion, Memoization, 2D Interval DP, LCS, Two-Row LCS, Single-Array Interval DP | [View Solution](src/_17_dynamicprogramming/_12_LongestPalindromicSubsequence.java) |
 
 ### Graphs
 
