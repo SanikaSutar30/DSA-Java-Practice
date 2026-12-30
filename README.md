@@ -98,7 +98,7 @@ Folders will be added as problems are completed.
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
 | 16  | Greedy Algorithms      |              0 | Pending |
-| 17  | Dynamic Programming    |              7 | In Progress |
+| 17  | Dynamic Programming    |              8 | In Progress |
 | 18  | Trees                  |              0 | Pending |
 | 19  | Graphs                 |              1 | In Progress |
 | 20  | Trie                   |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              17 |
-| Medium     |               21 |
+| Medium     |               22 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **41** |
+| **Total**  |          **42** |
 
 ## Problem-Solving Methodology
 
@@ -223,6 +223,8 @@ Each problem is approached through the following steps:
 | 0322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Brute Force Recursion, Pick / Not Pick Recursion, 1D Memoization, 2D Memoization, 2D Tabulation, Space-Optimized DP, BFS | [View Solution](src/_17_dynamicprogramming/_6_CoinChange.java) |
 
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | Generate Subsequences, Recursion, Memoization, 2D Tabulation, Two-Row DP, Single-Row DP | [View Solution](src/_17_dynamicprogramming/_7_LongestCommonSubsequence.java) |
+
+| 0300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Generate Subsequences, Pick / Not Pick Recursion, 2D Memoization, 2D Tabulation, Space-Optimized Tabulation, 1D DP (two variants), Binary Search + Patience Sorting | [View Solution](src/_17_dynamicprogramming/_8_LongestIncreasingSubsequence.java) |
 
 ### Graphs
 
