@@ -93,7 +93,7 @@ Folders will be added as problems are completed.
 | 09  | Recursion              |              0 | Pending |
 | 10  | Backtracking           |              0 | Pending |
 | 11  | Linked List            |              0 | Pending |
-| 12  | Stack                  |              1 | In Progress |
+| 12  | Stack                  |              2 | In Progress |
 | 13  | Queue                  |              0 | Pending |
 | 14  | Heap                   |              0 | Pending |
 | 15  | Bit Manipulation       |              0 | Pending |
@@ -111,10 +111,10 @@ Folders will be added as problems are completed.
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
 | Easy       |              17 |
-| Medium     |               20 |
+| Medium     |               21 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **40** |
+| **Total**  |          **41** |
 
 ## Problem-Solving Methodology
 
@@ -203,6 +203,8 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | String Replacement, StringBuilder, Stack, Stack + HashMap, ArrayDeque, Custom Character Array Stack | [View Solution](src/_12_stack/_1_ValidParentheses.java) |
+
+| 0503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Brute Force (Circular Traversal), Monotonic Stack (Right to Left), Monotonic Stack (Left to Right), ArrayDeque, Custom Integer Array Stack | [View Solution](src/_12_stack/_2_NextGreaterElementII.java) |
 
 ### Dynamic Programming
 
