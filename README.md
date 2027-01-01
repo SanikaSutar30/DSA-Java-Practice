@@ -262,6 +262,10 @@ Each problem is approached through the following steps:
 
 The supplied Unique Subarray Sums constraints omit the array-value range; the quadratic baseline may not pass the largest cases.
 
+**Independent Infosys practice:** Start with a separate Java practice template containing a short problem statement, an unimplemented solution method, and a runnable `main()` with test cases and expected outputs. Keep completed solutions separate and do not count a practice template as a new unique problem.
+
+- [Question 1 — Unique Subarray Sums practice template](src/_23_infosys/_1_UniqueSubarraySums_Practice.java)
+
 Additional topic-wise sections will be added as practice progresses.
 
 ## How to Run the Programs
