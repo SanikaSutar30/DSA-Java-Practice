@@ -82,14 +82,14 @@ Folders will be added as problems are completed.
 
 | No. | Topic                  | Problems Added | Status  |
 | --- | ---------------------- | -------------: | ------- |
-| 01  | Arrays                 |              24 | In Progress |
+| 01  | Arrays                 |              25 | In Progress |
 | 02  | Strings                |              1 | In Progress |
-| 03  | Hashing                |              0 | Pending |
+| 03  | Hashing                |              1 | In Progress |
 | 04  | Two Pointers           |              0 | Pending |
 | 05  | Sliding Window         |              0 | Pending |
 | 06  | Prefix Sum             |              1 | In Progress |
 | 07  | Sorting                |              0 | Pending |
-| 08  | Binary Search          |              2 | In Progress |
+| 08  | Binary Search          |              3 | In Progress |
 | 09  | Recursion              |              0 | Pending |
 | 10  | Backtracking           |              0 | Pending |
 | 11  | Linked List            |              0 | Pending |
@@ -100,7 +100,7 @@ Folders will be added as problems are completed.
 | 16  | Greedy Algorithms      |              0 | Pending |
 | 17  | Dynamic Programming    |              12 | In Progress |
 | 18  | Trees                  |              0 | Pending |
-| 19  | Graphs                 |              1 | In Progress |
+| 19  | Graphs                 |              2 | In Progress |
 | 20  | Trie                   |              0 | Pending |
 | 21  | Number Theory          |              2 | In Progress |
 | 22  | Segment Tree           |              0 | Pending |
@@ -110,11 +110,11 @@ Folders will be added as problems are completed.
 
 | Difficulty | Solutions Added |
 | ---------- | --------------: |
-| Easy       |              17 |
-| Medium     |               26 |
+| Easy       |              20 |
+| Medium     |               27 |
 | Hard       |               1 |
 | Unrated    |               2 |
-| **Total**  |          **46** |
+| **Total**  |          **50** |
 
 ## Problem-Solving Methodology
 
@@ -173,6 +173,8 @@ Each problem is approached through the following steps:
 
 | HackerRank | [Pairs](https://www.hackerrank.com/challenges/pairs/problem) | Medium | Brute Force, Sorting + Binary Search, One-Pass HashMap | [View Solution](src/_01_arrays/_24_Pairs.java) |
 
+| 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Brute Force, Sorting + Frequency Counting, Two-Pass HashMap, One-Pass HashMap, Extended Boyer-Moore | [View Solution](src/_01_arrays/_25_MajorityElementII.java) |
+
 ### Strings
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
@@ -183,6 +185,7 @@ Each problem is approached through the following steps:
 
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Brute Force, Sorting + Binary Search, Two HashSets, LinkedHashMap, Two-Pass HashMap | [View Solution](src/_03_hashing/_1_KthDistinctStringInAnArray.java) |
 
 ### Prefix Sum
 
@@ -197,6 +200,8 @@ Each problem is approached through the following steps:
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Linear Search, Pivot + Binary Search, Modified Binary Search (Recursive and Iterative) | [View Solution](src/_08_binarysearch/_1_SearchInRotatedSortedArray.java) |
 
 | 0153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Linear Search, Sorting, Linear Pivot Search, Binary Pivot Detection, Modified Binary Search, Recursive Binary Search | [View Solution](src/_08_binarysearch/_2_FindMinimumInRotatedSortedArray.java) |
+
+| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Forward Linear Search, Backward Linear Search, Recursive Binary Search, Iterative Binary Search with Answer, Lower Bound Binary Search | [View Solution](src/_08_binarysearch/_3_FirstBadVersion.java) |
 
 ### Stack
 
@@ -239,6 +244,8 @@ Each problem is approached through the following steps:
 | Problem No. | Problem Name | Difficulty | Approach | Java Solution |
 | ----------- | ------------ | ---------- | -------- | ------------- |
 | Practice | Maximum Vertex-Profit Path in a DAG | Medium (practice) | Brute Force DFS, DFS + Memoization, DFS Topological Sort + DP, Kahn's Algorithm + DP | [View Solution](src/_19_graphs/_1_MaxProfitInDAG.java) |
+
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Brute Force, Frequency Array, HashMap, HashSet, Adjacency List, First Two Edges | [View Solution](src/_19_graphs/_2_FindCenterOfStarGraph.java) |
 
 ### Number Theory
 
